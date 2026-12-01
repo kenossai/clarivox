@@ -2210,16 +2210,18 @@
     ////////////////////////////////////////////////////
     // 47. customSwiper / slider-testimonial
     function customSwiper() {
+        const isFullWidthTestimonial = $('.slider-testimonial').hasClass('slider-testimonial-full');
+        const testimonialSlideCount = document.querySelectorAll('.slider-testimonial-full .swiper-slide').length;
         const sliderTestimonial = new Swiper('.slider-testimonial', {
-            slidesPerView: 4,
-            spaceBetween: 35,
+            slidesPerView: isFullWidthTestimonial ? 1 : 4,
+            spaceBetween: isFullWidthTestimonial ? 0 : 35,
             slidesPerGroup: 1,
-            centeredSlides: true,
-            loop: true,
+            centeredSlides: !isFullWidthTestimonial,
+            loop: isFullWidthTestimonial ? testimonialSlideCount > 1 : true,
             autoplay: {
                 delay: 5000,
             },
-            breakpoints: {
+            breakpoints: isFullWidthTestimonial ? {} : {
                 1200: {
                     slidesPerView: 3,
                 },
