@@ -391,7 +391,7 @@
                                     <div class="testimonial-bottom-wrap">
                                         <div class="testimonial-content">
                                             <p
-                                                class="testimonial-content-text fz-font-3xl fw-400 lh-sm neutral-900">
+                                                class="testimonial-content-text fz-font-xl fw-400 lh-sm neutral-900">
                                                 “{{ $testimonial->content }}”</p>
 
                                             <div class="testimonial-author d-flex mb-0" style="margin-top: 32px; padding-top: 0;">
